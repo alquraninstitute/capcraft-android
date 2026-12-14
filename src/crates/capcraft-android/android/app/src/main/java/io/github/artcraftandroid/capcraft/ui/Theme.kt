@@ -8,7 +8,7 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 
-/** CapCraft's palette: a black editor with one cyan accent. */
+/** MEEM Cut palette: black editor with gold accent (MEEM ONLINE ACADEMY). */
 object Palette {
     val Black = Color(0xFF000000)
     /** The editor's chrome: top bar, timeline and dock. */
@@ -19,9 +19,9 @@ object Palette {
     val Card = Color(0xFF242424)
     val CardPressed = Color(0xFF2E2E2E)
     val Divider = Color(0xFF2A2A2A)
-    val Accent = Color(0xFF00CAE0)
+    val Accent = Color(0xFFE8B84E)
     /** Words on the accent: the Export button's dark ink. */
-    val OnAccent = Color(0xFF1E2129)
+    val OnAccent = Color(0xFF1A1405)
     /** The editor's top part: top bar, preview surround and play bar. */
     val EditorTop = Color(0xFF141414)
     /** The timeline and the bottom bar under it. */
@@ -51,7 +51,7 @@ object Palette {
     val AudioClip = Color(0xFF2A5256)
     /** Beat marks on sound clips. */
     val Beat = Color(0xFFFFD60A)
-    val AudioWave = Color(0xFF00B2C2)
+    val AudioWave = Color(0xFFE8B84E)
     val OverlayClip = Color(0xFF2B2B2B)
     val Danger = Color(0xFFFF4D4F)
 }

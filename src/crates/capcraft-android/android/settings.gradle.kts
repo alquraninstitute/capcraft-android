@@ -21,5 +21,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "CapCraft"
+rootProject.name = "MEEM Cut"
 include(":app")
